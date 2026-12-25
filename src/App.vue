@@ -10,7 +10,7 @@ const month = today.getMonth() + 1;
 const day = today.getDate();
 
 const isSnowSeason = (month === 12 && day >= 20) || (month === 1 && day <= 5);
-const isNewYear = true// (month === 12 && day === 31) || (month === 1 && day === 1);
+const isNewYear =  (month === 12 && day === 31) || (month === 1 && day === 1);
 
 const vSnow = {
   mounted: (el, binding) => {
